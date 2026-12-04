@@ -1040,3 +1040,26 @@ footer.footer {
         padding: 2px 7px !important;
     }
 }
+/* Recruiter-focused spacing and interaction states */
+#hero { min-height: auto; padding-top: 5rem; padding-bottom: 5rem; }
+#project { padding-top: 4.5rem; }
+.projects-grid, .sertif-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); max-width: 1200px; margin: 0 auto; }
+.project-card[hidden] { display: none; }
+.more-certificates { max-width: 1200px; margin: 2rem auto 0; }
+.more-certificates summary { color: var(--accent-blue-light); cursor: pointer; font-weight: 600; margin-bottom: 1.5rem; }
+:focus-visible { outline: 3px solid #93c5fd; outline-offset: 4px; }
+@media (max-width: 768px) {
+    section { padding: 3.5rem 5%; }
+    #hero { padding-top: 3rem; padding-bottom: 3.5rem; }
+    .hero-container { flex-direction: column; gap: 2rem; }
+    .profile-img img { width: 145px; height: 145px; }
+    .hero-text h1 { font-size: clamp(2.1rem, 9vw, 2.6rem); }
+    .hero-text p.lead { font-size: 1rem; margin-bottom: 1.5rem; }
+    .section-title { font-size: 1.9rem; }
+    .filter-container { margin-bottom: 2rem; }
+    .profile-container-new { padding: 1.4rem; gap: 2rem; }
+    .bio-table th, .bio-table td { display: block; width: 100%; overflow-wrap: anywhere; padding: .2rem 0; }
+    .bio-table td { padding-bottom: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; } }
+.mobile-menu-btn { font: inherit; font-weight: 600; padding: .55rem .75rem; border: 1px solid var(--border-color); border-radius: 8px; }

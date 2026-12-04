@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portofolio Dzulfikri Adjmal - AI & Software Engineer Specialist (Machine Learning, LLM, MCP, MLOps, IoT, & Web Development). Student at UPN Veteran Jakarta with GPA 3.90/4.00 and Data Science Ex-Intern at Ministry of Finance RI.">
+        content="Informatics graduate and AI & Backend Engineer. Former Data Science intern at Indonesia’s Ministry of Finance. Explore my AI and backend projects.">
     <meta name="keywords"
         content="Dzulfikri Adjmal, Portfolio, AI Engineer, Machine Learning, MLOps, MCP, Model Context Protocol, LLM, Kemenkeu, UPN Veteran Jakarta">
     <meta name="author" content="Dzulfikri Adjmal">
 
-    <title>Dzulfikri Adjmal | AI & Software Engineer Portfolio</title>
+    <title>Dzulfikri Adjmal | AI & Backend Engineer</title>
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -27,8 +27,8 @@
         <div class="title-webpage">
             <a href="#hero">Dzulfikri <span>Adjmal</span></a>
         </div>
-        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Navigation">
-            <i class="fa-solid fa-bars"></i>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-list">
+            <span>Menu</span>
         </button>
         <nav class="nav-list" id="nav-list">
             <ul>
@@ -39,8 +39,8 @@
                 <li>
                     <button class="lang-toggle-btn" id="lang-toggle" aria-label="Switch Language"
                         title="Ganti Bahasa / Switch Language">
-                        <i class="fa-solid fa-globe"></i> <span id="lang-id" class="active-lang">ID</span> / <span
-                            id="lang-en">EN</span>
+                        <i class="fa-solid fa-globe"></i> <span id="lang-id">ID</span> / <span
+                            id="lang-en" class="active-lang">EN</span>
                     </button>
                 </li>
             </ul>
@@ -54,16 +54,9 @@
         <section id="hero">
             <div class="hero-container">
                 <div class="hero-text">
-                    <div class="hero-badge" data-i18n="hero_badge">
-                        <i class="fa-solid fa-brain"></i> AI & MLOps Specialist | Ex-Intern Kemenkeu RI
-                    </div>
-                    <h1 data-i18n="hero_greeting">Halo, Saya <br><span>Dzulfikri Adjmal</span></h1>
-                    <p class="lead" data-i18n="hero_lead">
-                        Mahasiswa Informatika UPN "Veteran" Jakarta (IPK 3.90/4.00) spesialisasi <strong>Machine
-                            Learning, AI, dan MLOps</strong>. Berpengalaman merancang end-to-end ML pipelines,
-                        mengintegrasikan LLM dengan <strong>Model Context Protocol (MCP)</strong>, serta berkontribusi
-                        nyata pada efisiensi sistem di Kementerian Keuangan RI.
-                    </p>
+                    <div class="hero-badge" data-i18n="hero_badge">AI &amp; Backend Engineer</div>
+                    <h1 data-i18n="hero_greeting">Hi, I'm <br><span>Dzulfikri Adjmal</span></h1>
+                    <p class="lead" data-i18n="hero_lead">Informatics graduate building AI and backend systems. Previously a Data Science intern at Indonesia’s Ministry of Finance.</p>
                     <div class="hero-actions">
                         <a href="#project" class="btn btn-primary" data-i18n="btn_projects">
                             <i class="fa-solid fa-rocket"></i> Lihat Project
@@ -100,6 +93,90 @@
             </div>
 
             <div class="projects-grid">
+                <!-- Project 4: Nexo & Pigeon (KSM AIoT Bot Ecosystem) -->
+                <div class="project-card" data-category="ai devops">
+                    <div class="project-header">
+                        <div class="project-icon-box">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <a href="https://github.com/Dzoel31/nexo" target="_blank" class="project-github-btn"
+                            title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <h3 class="project-title">Nexo — Discord AI Assistant Prototype</h3>
+                    <div class="project-tags">
+                        <span class="badge badge-mcp"><i class="fa-solid fa-plug"></i> MCP Protocol</span>
+                        <span class="badge badge-ai">LLM Agent</span>
+                        <span class="badge badge-devops">Docker & CI/CD</span>
+                    </div>
+                    <p class="project-desc" data-i18n="desc_nexo">A Discord AI assistant prototype for a community. I worked on agent orchestration and MCP integration; GitHub notifications are in use.</p>
+                    <div class="project-footer">
+                        <span class="project-date"><i class="fa-solid fa-calendar"></i> Jan - Feb 2026</span>
+                        <a href="https://github.com/Dzoel31/nexo" target="_blank" class="project-link"
+                            data-i18n="detail_project">
+                            Detail Project <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5: Legal RAG System -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-header">
+                        <div class="project-icon-box">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <a href="https://github.com/Dzoel31/legal-rag-dicoding-submission" target="_blank"
+                            class="project-github-btn" title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <h3 class="project-title">Legal Document RAG</h3>
+                    <div class="project-tags">
+                        <span class="badge badge-ai"><i class="fa-solid fa-brain"></i> RAG System</span>
+                        <span class="badge badge-ai">LangChain</span>
+                        <span class="badge badge-web">Vector DB</span>
+                    </div>
+                    <p class="project-desc" data-i18n="desc_rag">To help find answers in legal documents, I built a RAG submission combining retrieval with a fine-tuned language model. Evaluation and further improvements are planned.</p>
+                    <div class="project-footer">
+                        <span class="project-date"><i class="fa-solid fa-calendar"></i> Jun 2026</span>
+                        <a href="https://github.com/Dzoel31/legal-rag-dicoding-submission" target="_blank"
+                            class="project-link" data-i18n="detail_project">
+                            Detail Project <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Smart Hydroponic Backend API -->
+                <div class="project-card" data-category="web devops iot">
+                    <div class="project-header">
+                        <div class="project-icon-box">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <a href="https://github.com/Dzoel31/smart-hydroponic" target="_blank" class="project-github-btn"
+                            title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <h3 class="project-title">Smart Hydroponic Backend</h3>
+                    <div class="project-tags">
+                        <span class="badge badge-web"><i class="fa-solid fa-code"></i> FastAPI</span>
+                        <span class="badge badge-iot"><i class="fa-solid fa-wifi"></i> IoT & ESP32</span>
+                        <span class="badge badge-devops">PostgreSQL & TimescaleDB</span>
+                        <span class="badge badge-ai">SQLAlchemy & Alembic</span>
+                        <span class="badge badge-devops">Pydantic & UV</span>
+                        <span class="badge badge-docker"><i class="fa-solid fa-docker"></i> Docker</span>
+                    </div>
+                    <p class="project-desc" data-i18n="desc_hydro_backend">To monitor hydroponic conditions, I worked on a FastAPI backend that receives sensor data, validates input, and stores time-series data in PostgreSQL/TimescaleDB.</p>
+                    <div class="project-footer">
+                        <span class="project-date"><i class="fa-solid fa-calendar"></i> Aug 2026</span>
+                        <a href="https://github.com/Dzoel31/smart-hydroponic" target="_blank" class="project-link"
+                            data-i18n="detail_project">
+                            Detail Project <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
                 <!-- Project 1: PDF Extractor (Kemenkeu) -->
                 <div class="project-card" data-category="ai">
                     <div class="project-header">
@@ -107,8 +184,8 @@
                             <i class="fa-solid fa-file-invoice"></i>
                         </div>
                         <a href="https://github.com/Dzoel31/pdf-extractor" target="_blank" class="project-github-btn"
-                            title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
+                            title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
                         </a>
                     </div>
                     <h3 class="project-title">PDF & Audio Extractor Pipeline</h3>
@@ -131,40 +208,6 @@
                     </div>
                 </div>
 
-                <!-- Project 2: Smart Hydroponic Backend API -->
-                <div class="project-card" data-category="web devops iot">
-                    <div class="project-header">
-                        <div class="project-icon-box">
-                            <i class="fa-solid fa-server"></i>
-                        </div>
-                        <a href="https://github.com/Dzoel31/smart-hydroponic" target="_blank" class="project-github-btn"
-                            title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                    </div>
-                    <h3 class="project-title">Smart Hydroponic - IoT & Backend</h3>
-                    <div class="project-tags">
-                        <span class="badge badge-web"><i class="fa-solid fa-code"></i> FastAPI</span>
-                        <span class="badge badge-iot"><i class="fa-solid fa-wifi"></i> IoT & ESP32</span>
-                        <span class="badge badge-devops">PostgreSQL & TimescaleDB</span>
-                        <span class="badge badge-ai">SQLAlchemy & Alembic</span>
-                        <span class="badge badge-devops">Pydantic & UV</span>
-                        <span class="badge badge-docker"><i class="fa-solid fa-docker"></i> Docker</span>
-                    </div>
-                    <p class="project-desc" data-i18n="desc_hydro_backend">
-                        Layanan Backend API berbasis Python FastAPI untuk menerima telemetry data sensor IoT (suhu,
-                        kelembaban, pH, TDS), validasi Pydantic, migrasi Alembic, serta manajemen database time-series
-                        di TimescaleDB.
-                    </p>
-                    <div class="project-footer">
-                        <span class="project-date"><i class="fa-solid fa-calendar"></i> Aug 2026</span>
-                        <a href="https://github.com/Dzoel31/smart-hydroponic" target="_blank" class="project-link"
-                            data-i18n="detail_project">
-                            Detail Project <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
                 <!-- Project 3: Smart Hydroponic MCP -->
                 <div class="project-card" data-category="iot ai">
                     <div class="project-header">
@@ -172,8 +215,8 @@
                             <i class="fa-solid fa-microchip"></i>
                         </div>
                         <a href="https://github.com/Dzoel31/smart-hydroponic-mcp" target="_blank"
-                            class="project-github-btn" title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
+                            class="project-github-btn" title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
                         </a>
                     </div>
                     <h3 class="project-title">Smart Hydroponic MCP Integration</h3>
@@ -195,67 +238,6 @@
                     </div>
                 </div>
 
-                <!-- Project 4: Nexo & Pigeon (KSM AIoT Bot Ecosystem) -->
-                <div class="project-card" data-category="ai devops">
-                    <div class="project-header">
-                        <div class="project-icon-box">
-                            <i class="fa-solid fa-robot"></i>
-                        </div>
-                        <a href="https://github.com/Dzoel31/nexo" target="_blank" class="project-github-btn"
-                            title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                    </div>
-                    <h3 class="project-title">KSM AIoT Bot Ecosystem (Nexo)</h3>
-                    <div class="project-tags">
-                        <span class="badge badge-mcp"><i class="fa-solid fa-plug"></i> MCP Protocol</span>
-                        <span class="badge badge-ai">LLM Agent</span>
-                        <span class="badge badge-devops">Docker & CI/CD</span>
-                    </div>
-                    <p class="project-desc" data-i18n="desc_nexo">
-                        Ekosistem AI Discord terpadu (WebHook Gateway dan Agent Orchestrator). Mengintegrasikan Model
-                        Context Protocol (MCP) untuk pemanggilan tool eksternal secara dinamis dan automated
-                        zero-downtime deployment melalui integrasi dengan WebHook Portainer.
-                    </p>
-                    <div class="project-footer">
-                        <span class="project-date"><i class="fa-solid fa-calendar"></i> Jan - Feb 2026</span>
-                        <a href="https://github.com/Dzoel31/nexo" target="_blank" class="project-link"
-                            data-i18n="detail_project">
-                            Detail Project <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 5: Legal RAG System -->
-                <div class="project-card" data-category="ai">
-                    <div class="project-header">
-                        <div class="project-icon-box">
-                            <i class="fa-solid fa-database"></i>
-                        </div>
-                        <a href="https://github.com/Dzoel31/legal-rag-dicoding-submission" target="_blank"
-                            class="project-github-btn" title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                    </div>
-                    <h3 class="project-title">Generative AI & Legal RAG System</h3>
-                    <div class="project-tags">
-                        <span class="badge badge-ai"><i class="fa-solid fa-brain"></i> RAG System</span>
-                        <span class="badge badge-ai">LangChain</span>
-                        <span class="badge badge-web">Vector DB</span>
-                    </div>
-                    <p class="project-desc" data-i18n="desc_rag">
-                        Sistem Retrieval-Augmented Generation (RAG) menggunakan fine-tuned Large Language Model (LLM)
-                        untuk menjawab pertanyaan berbasis konteks dokumen hukum secara presisi.
-                    </p>
-                    <div class="project-footer">
-                        <span class="project-date"><i class="fa-solid fa-calendar"></i> Jun 2026</span>
-                        <a href="https://github.com/Dzoel31/legal-rag-dicoding-submission" target="_blank"
-                            class="project-link" data-i18n="detail_project">
-                            Detail Project <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
                 <!-- Project 6: End-to-End MLOps Pipeline -->
                 <div class="project-card" data-category="devops ai">
                     <div class="project-header">
@@ -263,8 +245,8 @@
                             <i class="fa-solid fa-gears"></i>
                         </div>
                         <a href="https://github.com/Dzoel31/Machine-Learning-Operations-Dicoding-Submission"
-                            target="_blank" class="project-github-btn" title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
+                            target="_blank" class="project-github-btn" title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
                         </a>
                     </div>
                     <h3 class="project-title">MLOps & ML Pipeline</h3>
@@ -293,8 +275,8 @@
                             <i class="fa-solid fa-cart-shopping"></i>
                         </div>
                         <a href="https://github.com/Dzoel31/constructify" target="_blank" class="project-github-btn"
-                            title="GitHub Repository">
-                            <i class="fa-brands fa-github"></i>
+                            title="GitHub Repository" aria-label="GitHub repository">
+                            <span aria-hidden="true">↗</span>
                         </a>
                     </div>
                     <h3 class="project-title">Constructify - E-Commerce Platform</h3>
@@ -374,6 +356,10 @@
                     </ul>
                 </div>
 
+            </div>
+            <details class="more-certificates">
+                <summary data-i18n="more_certificates">View more certificates</summary>
+                <div class="sertif-grid">
                 <!-- Sertifikat 4: ML Terapan -->
                 <div class="sertif-card">
                     <div class="sertif-img-box">
@@ -400,7 +386,7 @@
                     <div class="sertif-issuer"><i class="fa-solid fa-certificate"></i> Dicoding Indonesia</div>
                     <ul class="sertif-list">
                         <li>Continuous Integration & Automated Testing Pipeline</li>
-                        <li>Continuous Deployment & Zero-Downtime Server</li>
+                        <li>Continuous Deployment</li>
                         <li>Infrastructure Operation & Monitoring</li>
                         <li>DevSecOps & Pipeline Security</li>
                     </ul>
@@ -451,6 +437,7 @@
                     </ul>
                 </div>
             </div>
+            </details>
 
         </section>
         <!-- End of Sertifikat Section -->
@@ -465,17 +452,13 @@
                 <div class="profile-left">
                     <img src="./img/profile.jpg" alt="Dzulfikri Adjmal" class="profile-avatar">
                     <h3>Dzulfikri Adjmal</h3>
-                    <p class="role">AI & Software Engineer Specialist</p>
+                    <p class="role">AI &amp; Backend Engineer</p>
 
                     <ul class="social-links-list">
-                        <li><a href="mailto:dzulfikriadjmal@gmail.com" title="Email"><i
-                                    class="fa-solid fa-envelope"></i></a></li>
-                        <li><a href="https://github.com/Dzoel31" target="_blank" title="GitHub"><i
-                                    class="fa-brands fa-github"></i></a></li>
-                        <li><a href="https://linkedin.com/in/dzulfikriadjmal" target="_blank" title="LinkedIn"><i
-                                    class="fa-brands fa-linkedin"></i></a></li>
-                        <li><a href="https://www.instagram.com/dzoel.31/" target="_blank" title="Instagram"><i
-                                    class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="mailto:dzulfikriadjmal@gmail.com" title="Email" aria-label="Email">@</a></li>
+                        <li><a href="https://github.com/Dzoel31" target="_blank" title="GitHub" aria-label="GitHub">GH</a></li>
+                        <li><a href="https://linkedin.com/in/dzulfikriadjmal" target="_blank" title="LinkedIn" aria-label="LinkedIn">in</a></li>
+                        <li><a href="https://www.instagram.com/dzoel.31/" target="_blank" title="Instagram" aria-label="Instagram">IG</a></li>
                     </ul>
 
                     <a href="https://drive.google.com/file/d/128DRhT-xqFJ3AwG6RqwaUi-qxjVOhgCj/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="margin-top: 1.5rem; font-size: 0.85rem; padding: 0.55rem 1.1rem; width: 100%; justify-content: center;" data-i18n="btn_cv">

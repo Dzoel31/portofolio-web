@@ -6,17 +6,17 @@ document.addEventListener('DOMContentLoaded', function () {
             nav_project: "Project",
             nav_sertifikat: "Sertifikat",
             nav_profile: "Tentang Saya",
-            hero_badge: '<i class="fa-solid fa-brain"></i> AI & MLOps Specialist | Ex-Intern Kemenkeu RI',
-            hero_greeting: 'Halo, Saya <br><span>Dzulfikri Adjmal</span>',
-            hero_lead: 'Mahasiswa Informatika UPN "Veteran" Jakarta (IPK 3.90/4.00) spesialisasi <strong>Machine Learning, AI, dan MLOps</strong>. Berpengalaman merancang end-to-end ML pipelines, mengintegrasikan LLM dengan <strong>Model Context Protocol (MCP)</strong>, serta berkontribusi nyata pada efisiensi sistem di Kementerian Keuangan RI.',
-            btn_projects: '<i class="fa-solid fa-rocket"></i> Lihat Project',
-            btn_cv: '<i class="fa-solid fa-arrow-up-right-from-square"></i> Preview CV (Resume)',
-            btn_contact: '<i class="fa-solid fa-user"></i> Kontak & Bio',
+            hero_badge: "AI & Backend Engineer",
+            hero_greeting: "Halo, saya <br><span>Dzulfikri Adjmal</span>",
+            hero_lead: "Lulusan Informatika yang membangun sistem AI dan backend. Pernah menjadi Data Science intern di Kementerian Keuangan RI.",
+            btn_projects: "Lihat proyek",
+            btn_cv: "Lihat CV",
+            btn_contact: "Kontak & profil",
             metric_gpa_label: "IPK UPNVJ (GPA)",
             metric_projects_label: "Proyek AI & Software",
             metric_certs_label: "Sertifikasi Resmi",
             project_title: "Project Unggulan",
-            project_subtitle: "Kumpulan proyek terbaik di bidang AI Agent (MCP), RAG System, MLOps, IoT, Web Development, dan DevOps.",
+            project_subtitle: "Proyek pilihan AI, backend, dan sistem data.",
             filter_all: "Semua Proyek",
             filter_ai: "AI & LLM / MCP",
             filter_devops: "MLOps & DevOps",
@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
             bio_heading: "Biodata & Pendidikan",
             bio_univ_label: "Universitas",
             bio_major_label: "Program Studi",
-            bio_major_val: "S1 Informatika (Computer Science)",
+            bio_major_val: "Lulusan S1 Informatika",
             bio_gpa_label: "IPK / GPA",
             bio_exp_label: "Pengalaman",
             bio_exp_val: "Ex-Data Science Intern @ Kementerian Keuangan RI",
@@ -38,29 +38,30 @@ document.addEventListener('DOMContentLoaded', function () {
             
             // Descriptions
             desc_pdf: "Pipeline ekstraksi teks dokumen PDF dan transkripsi audio berbasis Python untuk memperkaya knowledge base chatbot KMS Chat di Kementerian Keuangan Learning Center.",
-            desc_hydro_backend: "Layanan Backend API berbasis Python FastAPI untuk menerima telemetry data sensor IoT (suhu, kelembaban, pH, TDS), validasi Pydantic, migrasi Alembic, serta manajemen database time-series di TimescaleDB.",
+            desc_hydro_backend: "Untuk memantau kondisi hidroponik, saya mengerjakan backend FastAPI yang menerima data sensor, memvalidasi input, dan menyimpan data deret waktu di PostgreSQL/TimescaleDB.",
             desc_hydro_mcp: "Server Model Context Protocol (MCP) untuk sistem hidroponik pintar. Memungkinkan LLM Agent memanggil tool otomatis untuk memantau data sensor.",
-            desc_nexo: "Ekosistem AI Discord terpadu (WebHook Gateway dan Agent Orchestrator). Mengintegrasikan Model Context Protocol (MCP) untuk pemanggilan tool eksternal secara dinamis dan automated zero-downtime deployment melalui integrasi dengan WebHook Portainer.",
-            desc_rag: "Sistem Retrieval-Augmented Generation (RAG) menggunakan fine-tuned Large Language Model (LLM) untuk menjawab pertanyaan berbasis konteks dokumen hukum secara presisi.",
+            desc_nexo: "Prototipe asisten AI Discord untuk komunitas. Saya mengembangkan orkestrasi agent dan integrasi MCP; notifikasi GitHub digunakan oleh komunitas.",
+            desc_rag: "Untuk membantu pencarian jawaban dalam dokumen hukum, saya membangun submission RAG yang menggabungkan retrieval dan model bahasa yang di-fine-tune. Evaluasi dan pengembangan lanjutan masih direncanakan.",
             desc_mlops: "Arsitektur pipeline machine learning menggunakan TensorFlow Extended (TFX) dan Apache Beam (Data Ingestion, Validation, Transformation, serta model serving dengan Railway).",
-            desc_constructify: "Proyek UAS mata kuliah Pemrograman Web: platform e-commerce pengadaan bahan bangunan dengan katalog produk dan manajemen pemesanan."
+            desc_constructify: "Proyek UAS mata kuliah Pemrograman Web: platform e-commerce pengadaan bahan bangunan dengan katalog produk dan manajemen pemesanan.",
+            more_certificates: "Lihat sertifikat lainnya",
         },
         en: {
             nav_home: "Home",
             nav_project: "Projects",
             nav_sertifikat: "Certificates",
             nav_profile: "About Me",
-            hero_badge: '<i class="fa-solid fa-brain"></i> AI & MLOps Specialist | Ex-Intern Ministry of Finance RI',
-            hero_greeting: 'Hi, I\'m <br><span>Dzulfikri Adjmal</span>',
-            hero_lead: 'Undergraduate Computer Science student at UPN Veteran Jakarta (GPA 3.90/4.00), specializing in <strong>Machine Learning, AI, and MLOps</strong>. Experienced in designing end-to-end ML pipelines, integrating LLMs with <strong>Model Context Protocol (MCP)</strong>, and driving system cost efficiency at the Ministry of Finance RI.',
-            btn_projects: '<i class="fa-solid fa-rocket"></i> View Projects',
-            btn_cv: '<i class="fa-solid fa-arrow-up-right-from-square"></i> Preview CV (Resume)',
-            btn_contact: '<i class="fa-solid fa-user"></i> Contact & Bio',
+            hero_badge: "AI & Backend Engineer",
+            hero_greeting: "Hi, I'm <br><span>Dzulfikri Adjmal</span>",
+            hero_lead: "Informatics graduate building AI and backend systems. Previously a Data Science intern at Indonesia’s Ministry of Finance.",
+            btn_projects: "View projects",
+            btn_cv: "View CV",
+            btn_contact: "Contact & profile",
             metric_gpa_label: "UPNVJ GPA",
             metric_projects_label: "AI & Software Projects",
             metric_certs_label: "Verified Certifications",
             project_title: "Featured Projects",
-            project_subtitle: "Collection of top projects in AI Agents (MCP), RAG Systems, MLOps, IoT, Web Development, & DevOps.",
+            project_subtitle: "Selected work across AI, backend, and data systems.",
             filter_all: "All Projects",
             filter_ai: "AI & LLM / MCP",
             filter_devops: "MLOps & DevOps",
@@ -74,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function () {
             bio_heading: "Bio & Education",
             bio_univ_label: "University",
             bio_major_label: "Major",
-            bio_major_val: "B.S. in Computer Science (Informatika)",
+            bio_major_val: "Informatics graduate",
             bio_gpa_label: "GPA",
             bio_exp_label: "Experience",
             bio_exp_val: "Ex-Data Science Intern @ Ministry of Finance RI",
@@ -82,21 +83,30 @@ document.addEventListener('DOMContentLoaded', function () {
             
             // Descriptions
             desc_pdf: "Python-based text extraction pipeline and automatic audio transcription to enrich the knowledge base for the KMS Chat chatbot at the Ministry of Finance Learning Center.",
-            desc_hydro_backend: "Python FastAPI Backend API service for ingesting IoT sensor telemetry data (temperature, humidity, pH, TDS), Pydantic validation, Alembic migrations, and time-series database management in TimescaleDB.",
+            desc_hydro_backend: "To monitor hydroponic conditions, I worked on a FastAPI backend that receives sensor data, validates input, and stores time-series data in PostgreSQL/TimescaleDB.",
             desc_hydro_mcp: "Model Context Protocol (MCP) server for smart hydroponics. Enables LLM Agents to dynamically invoke tools to monitor sensor data.",
-            desc_nexo: "Unified Discord AI ecosystem (Nexo Orchestrator & Pigeon Webhook). Integrates Model Context Protocol (MCP) for dynamic tool invocation and automated zero-downtime Docker CI/CD deployment.",
-            desc_rag: "Retrieval-Augmented Generation (RAG) system utilizing a custom fine-tuned LLM to provide context-aware responses based on specific legal document bases.",
+            desc_nexo: "A Discord AI assistant prototype for a community. I worked on agent orchestration and MCP integration; GitHub notifications are in use.",
+            desc_rag: "To help find answers in legal documents, I built a RAG submission combining retrieval with a fine-tuned language model. Evaluation and further improvements are planned.",
             desc_mlops: "End-to-end machine learning pipeline architecture using TensorFlow Extended (TFX) and Apache Beam (Data Ingestion, Validation, Transformation, and model serving with Railway).",
-            desc_constructify: "Web Programming Course Final Project: an e-commerce platform for building materials procurement with product catalogs and order management."
+            desc_constructify: "Web Programming Course Final Project: an e-commerce platform for building materials procurement with product catalogs and order management.",
+            more_certificates: "View more certificates",
         }
     };
 
     // 2. Language Switcher Logic
-    let currentLang = localStorage.getItem('pref-lang') || 'id';
+    let currentLang = 'en';
+    try {
+        const saved = localStorage.getItem('pref-lang');
+        if (saved === 'id' || saved === 'en') currentLang = saved;
+    } catch (_) { /* The page remains interactive when storage is unavailable. */ }
 
     function setLanguage(lang) {
         currentLang = lang;
-        localStorage.setItem('pref-lang', lang);
+        try { localStorage.setItem('pref-lang', lang); } catch (_) {}
+        document.documentElement.lang = lang;
+        document.querySelector('meta[name=description]').content = lang === 'id'
+            ? 'Lulusan Informatika dan AI & Backend Engineer. Pernah menjadi Data Science intern di Kementerian Keuangan RI. Jelajahi proyek AI dan backend saya.'
+            : 'Informatics graduate and AI & Backend Engineer. Former Data Science intern at Indonesia’s Ministry of Finance. Explore my AI and backend projects.';
 
         const langIdSpan = document.getElementById('lang-id');
         const langEnSpan = document.getElementById('lang-en');
@@ -110,6 +120,8 @@ document.addEventListener('DOMContentLoaded', function () {
                 langIdSpan.classList.remove('active-lang');
             }
         }
+
+        document.getElementById('lang-toggle').setAttribute('aria-label', lang === 'en' ? 'Switch language to Indonesian' : 'Switch language to English');
 
         // Translate all elements with data-i18n
         const elements = document.querySelectorAll('[data-i18n]');
@@ -168,24 +180,15 @@ document.addEventListener('DOMContentLoaded', function () {
     if (mobileMenuBtn && navList) {
         mobileMenuBtn.addEventListener('click', function () {
             navList.classList.toggle('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            if (navList.classList.contains('active')) {
-                icon.classList.remove('fa-bars');
-                icon.classList.add('fa-xmark');
-            } else {
-                icon.classList.remove('fa-xmark');
-                icon.classList.add('fa-bars');
-            }
+            mobileMenuBtn.setAttribute('aria-expanded', String(navList.classList.contains('active')));
+
         });
 
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
                 navList.classList.remove('active');
-                const icon = mobileMenuBtn.querySelector('i');
-                if (icon) {
-                    icon.classList.remove('fa-xmark');
-                    icon.classList.add('fa-bars');
-                }
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+
             });
         });
     }
@@ -195,28 +198,17 @@ document.addEventListener('DOMContentLoaded', function () {
     const projectCards = document.querySelectorAll('.project-card');
 
     filterBtns.forEach(btn => {
+        btn.setAttribute('aria-pressed', String(btn.classList.contains('active')));
         btn.addEventListener('click', function () {
             filterBtns.forEach(b => b.classList.remove('active'));
             this.classList.add('active');
 
             const filterValue = this.getAttribute('data-filter');
 
+            filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === this)));
             projectCards.forEach(card => {
-                const cardCategory = card.getAttribute('data-category');
-                
-                if (filterValue === 'all' || cardCategory.includes(filterValue)) {
-                    card.style.display = 'flex';
-                    setTimeout(() => {
-                        card.style.opacity = '1';
-                        card.style.transform = 'scale(1)';
-                    }, 50);
-                } else {
-                    card.style.opacity = '0';
-                    card.style.transform = 'scale(0.95)';
-                    setTimeout(() => {
-                        card.style.display = 'none';
-                    }, 250);
-                }
+                const categories = (card.getAttribute('data-category') || '').split(/\s+/);
+                card.hidden = filterValue !== 'all' && !categories.includes(filterValue);
             });
         });
     });
